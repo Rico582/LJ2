@@ -1,0 +1,10 @@
+{
+    "name": "terlo/lj2",
+    "description": "Calculator met Composer autoloading",
+    "autoload": {
+        "psr-4": {
+            "Project_calculator\\": "src/"
+        }
+    },
+    "require": {}
+}
